@@ -83,9 +83,3 @@ The Iris dataset contains measurements of iris flowers belonging to three differ
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
-
----
-
-## Conclusion
-
-Successfully performed Exploratory Data Analysis (EDA) on the Iris dataset using multiple visualization techniques. The analysis helped identify species distributions, feature relationships, data patterns, and correlations, providing valuable insights into the dataset.
