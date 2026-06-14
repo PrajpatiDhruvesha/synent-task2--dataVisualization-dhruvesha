@@ -1,4 +1,4 @@
-# Task 2: Exploratory Data Analysis (EDA) and Data Visualization
+# Task 2: Data Visualization
 
 ## Problem Statement
 
